@@ -11,6 +11,7 @@ The example agent checks monthly indicator submissions: it flags data-quality pr
 | [`openai_connect.py`](openai_connect.py) | Standard OpenAI connection for Python, VS Code and Google Colab; reuse it in any project |
 | [`standard_agent.py`](standard_agent.py) | Working agent template: tools, instructions, control loop, guardrails, logging, human approval |
 | [`test_agent.py`](test_agent.py) | Offline tests that make no API calls and cost nothing |
+| [`run_agent_in_colab.ipynb`](run_agent_in_colab.ipynb) | Google Colab notebook: upload the files, run the tests and run the agent |
 | [`indicators.csv`](indicators.csv) | Sample data with deliberate errors (duplicate, missing, negative, unusual and wrong-period values) |
 
 ## Quick start
@@ -40,6 +41,10 @@ python standard_agent.py 2026-11
 ```
 
 The agent reads `indicators.csv` and shows a draft summary. It saves `summary_2026-11.md` only if you approve it.
+
+## Run it in Google Colab
+
+Open `run_agent_in_colab.ipynb` in Colab: **File → Open notebook → GitHub**, then choose this repository. Run the cells from top to bottom.
 
 ## Use the connection in your own code
 
