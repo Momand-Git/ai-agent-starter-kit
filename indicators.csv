@@ -1,0 +1,8 @@
+indicator_id,name,period,target,actual,owner
+IND-01,Households receiving cash assistance,2026-11,500,460,Field team A
+IND-02,Children enrolled in learning centres,2026-11,300,310,Education
+IND-03,People reached with hygiene sessions,2026-11,1000,,WASH
+IND-04,Women attending livelihood training,2026-11,120,410,Livelihoods
+IND-02,Children enrolled in learning centres,2026-11,300,310,Education
+IND-05,Health referrals completed,2026-11,80,-5,Health
+IND-01,Households receiving cash assistance,2026-10,500,480,Field team A

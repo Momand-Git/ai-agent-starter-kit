@@ -1,0 +1,9 @@
+﻿# Not part of the starter kit (copies from earlier work in this session)
+README.md
+*.png
+*.jpg
+# Run outputs
+agent_log.txt
+summary_*.md
+__pycache__/
+.env
