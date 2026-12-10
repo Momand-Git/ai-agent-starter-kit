@@ -28,7 +28,10 @@
 | 10:38 | Saved the second Colab run | Tests passed, agent ran |
 | 10:47 | Final fixes | The agent reports every unusual value, the missing-key message is clearer, the notebook steps are clearer, and the README has an **Open in Colab** button |
 | 11:00 | Ran the final version in Colab and saved it | Tests passed. The report has the **Unusual** column, with IND-04 and IND-05 marked. |
-| Later | Built `beneficiary_agent.py` for the beneficiary list (756 households) | Only on the PC, not on GitHub yet. Excel files are blocked from upload. |
+| 11:30 | Built `beneficiary_agent.py` for the beneficiary list (756 households) and tested it on the real file | 318 households with problems (58% clean). Names, IDs and phones never sent to OpenAI. |
+| 11:45 | Uploaded the printable note (`AI_Agent_Complete_Note.pdf`), this work log, and the guide with Step 7 updated | On GitHub |
+| 11:47 | Uploaded the beneficiary agent code, tests and README section | Code only. GitHub checked: no Excel or beneficiary data. |
+| 11:52 | Fixed the approval prompt (PowerShell's invisible character before "y") in both agents and uploaded the fix | Agent saved `beneficiary_report.md` and `beneficiary_problems.xlsx` (374 rows) on the PC only |
 
 **Repository:** https://github.com/Momand-Git/ai-agent-starter-kit (private)
 **Folder on the PC:** Desktop → AI Agent Starter Kit
