@@ -122,7 +122,8 @@ if __name__ == "__main__":
     draft = run_agent(f"Check the indicator submissions for {period}.")
     print(draft)
     # Step 9/11: human approval before anything is saved or shared
-    if input("\nApprove and save this summary? (y/n): ").strip().lower() == "y":
+    # strip("﻿"): PowerShell pipes can put an invisible BOM before the answer
+    if input("\nApprove and save this summary? (y/n): ").strip("﻿ \t").lower() == "y":
         with open(f"summary_{period}.md", "w", encoding="utf-8") as f:
             f.write(draft)
         print(f"Saved summary_{period}.md")

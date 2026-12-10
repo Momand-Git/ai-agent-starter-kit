@@ -199,7 +199,8 @@ if __name__ == "__main__":
         sys.exit('Usage: python beneficiary_agent.py "path\\to\\beneficiaries.xlsx"')
     report = run_agent(sys.argv[1])
     print(report)
-    if input("\nApprove and save the report + problem sheet? (y/n): ").strip().lower() == "y":
+    # strip("﻿"): PowerShell pipes can put an invisible BOM before the answer
+    if input("\nApprove and save the report + problem sheet? (y/n): ").strip("﻿ \t").lower() == "y":
         with open("beneficiary_report.md", "w", encoding="utf-8") as f:
             f.write(report)
         if state["problems"]:
