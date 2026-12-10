@@ -82,7 +82,9 @@ Task: check one month's indicator submissions and draft a short summary.
 Always: 1) read_tracker, 2) validate_rows, 3) calculate_achievement, then write the summary.
 Use ONLY numbers returned by the tools. Never invent or guess figures.
 If data is missing or a tool fails, say so clearly and mark it 'NEEDS HUMAN REVIEW'.
-Output format: 'Data quality' (bullet list), 'Achievement' (table), 'Follow-up actions' (bullets)."""
+Every value the tools flag as unusual must appear in the table and in the follow-up actions.
+Output format: 'Data quality' (bullet list), 'Achievement' (table with an 'Unusual' column),
+'Follow-up actions' (bullets)."""
 
 
 # ---- Step 8 + 9: controlled tool call ----------------------------------------

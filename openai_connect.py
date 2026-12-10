@@ -23,7 +23,8 @@ def get_client() -> OpenAI:
     if not key:
         raise RuntimeError(
             "OPENAI_API_KEY not found. On Windows run: setx OPENAI_API_KEY \"sk-...\" "
-            "then restart VS Code. In Colab add it under Secrets (key icon)."
+            "then restart VS Code. In Colab add it under Secrets (key icon), turn on "
+            "Notebook access, and run the cell again after clicking Grant access."
         )
     return OpenAI(api_key=key, timeout=60, max_retries=3)
 

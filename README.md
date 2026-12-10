@@ -44,7 +44,9 @@ The agent reads `indicators.csv` and shows a draft summary. It saves `summary_20
 
 ## Run it in Google Colab
 
-Open `run_agent_in_colab.ipynb` in Colab: **File → Open notebook → GitHub**, then choose this repository. Run the cells from top to bottom.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Momand-Git/ai-agent-starter-kit/blob/main/run_agent_in_colab.ipynb)
+
+Click the badge, or in Colab go to **File → Open notebook → GitHub** and choose this repository. Then follow the steps at the top of the notebook.
 
 ## Use the connection in your own code
 
