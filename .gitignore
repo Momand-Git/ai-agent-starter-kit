@@ -7,3 +7,10 @@ agent_log.txt
 summary_*.md
 __pycache__/
 .env
+
+# Real beneficiary data and outputs (personal data) - never upload
+*.xlsx
+*.xls
+beneficiary_report.md
+beneficiary_problems.xlsx
+AI_Agent_Complete_Note.html

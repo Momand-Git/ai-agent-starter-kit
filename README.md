@@ -11,6 +11,9 @@ The example agent checks monthly indicator submissions: it flags data-quality pr
 | [`openai_connect.py`](openai_connect.py) | Standard OpenAI connection for Python, VS Code and Google Colab; reuse it in any project |
 | [`standard_agent.py`](standard_agent.py) | Working agent template: tools, instructions, control loop, guardrails, logging, human approval |
 | [`test_agent.py`](test_agent.py) | Offline tests that make no API calls and cost nothing |
+| [`beneficiary_agent.py`](beneficiary_agent.py) | Second agent: data-quality checks for a beneficiary list in Excel (duplicates, missing IDs, phone format, household size, return dates). Names, IDs and phones never leave your PC. |
+| [`test_beneficiary_agent.py`](test_beneficiary_agent.py) | Offline tests for the beneficiary agent, using made-up data |
+| [`AI_Agent_Complete_Note.pdf`](AI_Agent_Complete_Note.pdf) | Printable note: GitHub work log plus the 12-step guide |
 | [`run_agent_in_colab.ipynb`](run_agent_in_colab.ipynb) | Google Colab notebook: upload the files, run the tests and run the agent |
 | [`indicators.csv`](indicators.csv) | Sample data with deliberate errors (duplicate, missing, negative, unusual and wrong-period values) |
 
@@ -41,6 +44,16 @@ python standard_agent.py 2026-11
 ```
 
 The agent reads `indicators.csv` and shows a draft summary. It saves `summary_2026-11.md` only if you approve it.
+
+## Beneficiary data-quality agent
+
+```powershell
+pip install pandas openpyxl
+python test_beneficiary_agent.py
+python beneficiary_agent.py "C:\path\to\Beneficiary Data.xlsx"
+```
+
+The agent expects the 25-column beneficiary survey form (name … female PWDs). OpenAI only sees row numbers, problem types and counts. After you approve, it saves `beneficiary_report.md` and `beneficiary_problems.xlsx` on your PC. Excel files are blocked from GitHub by `.gitignore`.
 
 ## Run it in Google Colab
 
